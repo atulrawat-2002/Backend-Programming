@@ -1,0 +1,1 @@
+# A http method is said to be idempotent if the effect on the server making multiple requests is same as making single request
